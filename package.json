@@ -1,0 +1,21 @@
+{
+  "name": "voting-api-tests",
+  "version": "1.0.0",
+  "description": "Практична робота 4: інтеграційні тести та TDD для Voting API",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest --runInBand"
+  },
+  "keywords": [],
+  "author": "Nadtochii",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.2",
+    "sql.js": "^1.14.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.2.2"
+  }
+}
